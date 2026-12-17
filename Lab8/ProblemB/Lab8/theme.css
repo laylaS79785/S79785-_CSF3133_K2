@@ -1,0 +1,162 @@
+/* 1. CSS Custom Properties & Bootstrap Variable Overrides */
+:root {
+  --bs-primary: #6D28D9;
+  --bs-primary-rgb: 109, 40, 217;
+  --bs-body-font-family: 'Inter', Arial, sans-serif;
+  --bs-body-color: #1F2937;
+
+  --brand-purple: #6D28D9;
+  --brand-purple-dark: #251B54;
+  --brand-gold: #F5B727;
+  --brand-gold-hover: #E0A316;
+  --brand-lavender: #F3F0FA;
+  --font-heading: 'Poppins', Arial, sans-serif;
+}
+
+/* 2. Typography & Paragraph Readability */
+h1, h2, h3, h4, h5, .navbar-brand {
+  font-family: var(--font-heading);
+}
+
+p {
+  line-height: 1.6;
+}
+
+.text-primary-theme {
+  color: var(--brand-purple);
+}
+
+.bg-soft-lavender {
+  background-color: var(--brand-lavender);
+}
+
+/* 3. Navigation Bar & Active Link Highlight */
+.navbar-techzone {
+  background-color: var(--brand-purple);
+}
+
+.navbar-brand {
+  font-size: 1.35rem;
+  text-align: center;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 500;
+  border-bottom: 2px solid transparent;
+  padding-bottom: 0.3rem;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link.active {
+  color: var(--brand-gold);
+  border-bottom-color: var(--brand-gold);
+}
+
+/* 4. Hero Header Section (background-size: cover & readable white text) */
+.hero-header {
+  background-image: linear-gradient(135deg, #241952 0%, #37237A 55%, #5B21B6 100%);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.text-white-90 {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.hero-illustration-box {
+  max-width: 390px;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+/* 5. Branded Gold Buttons */
+.btn-brand {
+  background-color: var(--brand-gold);
+  border-color: var(--brand-gold);
+  color: #1F2937;
+}
+
+.btn-brand:hover,
+.btn-brand:focus {
+  background-color: var(--brand-gold-hover);
+  border-color: var(--brand-gold-hover);
+  color: #111827;
+}
+
+.btn-primary {
+  background-color: var(--brand-purple);
+  border-color: var(--brand-purple);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #5B21B6;
+  border-color: #5B21B6;
+}
+
+/* 6. Section Headings & Product Cards */
+.section-title {
+  color: #1F2937;
+  font-weight: 700;
+  border-bottom: 3px solid var(--brand-purple);
+}
+
+.product-card {
+  border: 1px solid #E5E7EB;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.14);
+}
+
+.product-img-area {
+  height: 155px;
+  background-size: cover;
+  background-position: center;
+}
+
+.product-bg-1 {
+  background-image: linear-gradient(135deg, #A78BFA 0%, #6D28D9 100%);
+}
+
+.product-bg-2 {
+  background-image: linear-gradient(135deg, #EAB308 0%, #8B5CF6 100%);
+}
+
+.product-bg-3 {
+  background-image: linear-gradient(135deg, #93A5CF 0%, #2E346E 100%);
+}
+
+/* 7. Footer Styling */
+.site-footer {
+  background-color: var(--brand-purple-dark);
+  color: #FFFFFF;
+  text-align: center;
+  padding: 24px 0;
+}
+
+.product-img-fit {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    padding: 15px;
+    background-color: #ffffff;
+    display: block;
+}
+
+/* PRODUCT CARD */
+
+.product-card {
+    overflow: hidden;
+}
+
+.product-card img {
+    max-width: 100%;
+}
