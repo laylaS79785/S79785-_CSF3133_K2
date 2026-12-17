@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+
+    <!-- Fixed Vertical Side Navigation -->
+    <nav class="sidenav">
+        <a href="#home">Home</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#registration">Registration</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <!-- Main Content Wrapper -->
+    <main class="main-content">
+        
+        <!-- Banner Section (banner.jpg) -->
+        <section id="home" class="banner">
+            <img src="ecoC.png" alt="Students cleaning the beach">
+            <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+        </section>
+
+        <!-- Slideshow Section (photo1.jpg, photo2.jpg, photo3.jpg) -->
+        <section id="gallery" class="section-block">
+            <h2>Event Highlights</h2>
+            <div class="slide">
+                <img src="beachC.png" alt="Beach clean-up">
+                <p class="caption">Beach Clean-Up</p>
+            </div>
+            <div class="slide">
+                <img src="treeP.png" alt="Tree planting">
+                <p class="caption">Tree Planting</p>
+            </div>
+            <div class="slide">
+                <img src="rcy_booth.png" alt="Recycling booth">
+                <p class="caption">Recycling Booth</p>
+            </div>
+        </section>
+
+        <!-- Volunteer Registration Progress Section -->
+        <section id="registration" class="section-block">
+            <h2>Volunteer Registration Progress</h2>
+            <div class="progress-container">
+                <div class="progress-bar" id="bar">0%</div>
+            </div>
+            <p id="status-msg" class="status-message"></p>
+            <div class="button-group">
+                <button id="join">Join as Volunteer</button>
+                <button id="reset">Reset</button>
+            </div>
+        </section>
+
+        <!-- Frequently Asked Questions Section -->
+        <section id="faq" class="section-block">
+            <h2>Frequently Asked Questions</h2>
+            
+            <button class="collapsible">Who can join?</button>
+            <div class="content"><p>All UMT students are welcome.</p></div>
+
+            <button class="collapsible">What should I bring on the event day?</button>
+            <div class="content"><p>Please bring a reusable water bottle, sun protection, and comfortable closed-toe shoes. Gloves and trash bags will be provided.</p></div>
+
+            <button class="collapsible">Will merit points or certificates be provided?</button>
+            <div class="content"><p>Yes, all registered participants who complete the session will receive an e-certificate and official campus merit points.</p></div>
+        </section>
+
+    </main>
+
+    <!-- Link to external JavaScript file -->
+    <script src="lab7_ExerA.js"></script>
+</body>
+</html>
