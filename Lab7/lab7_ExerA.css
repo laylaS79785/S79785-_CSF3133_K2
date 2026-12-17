@@ -1,0 +1,155 @@
+/* Smooth scrolling for navigation links */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Fixed Vertical Side Navigation */
+.sidenav {
+    height: 100%;
+    width: 180px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #7d2e69;
+    padding-top: 20px;
+    z-index: 1000;
+}
+
+.sidenav a {
+    padding: 12px 20px;
+    text-decoration: none;
+    font-size: 16px;
+    color: #ffffff;
+    display: block;
+    transition: background-color 0.3s, padding-left 0.3s;
+}
+
+.sidenav a:hover {
+    background-color: lch(22.8% 40.4 335.48);
+    padding-left: 28px;
+}
+
+/* Main Content Layout */
+.main-content {
+    margin-left: 180px;
+}
+
+.section-block {
+    padding: 20px;
+}
+
+/* Banner Section */
+.banner {
+    position: relative;
+}
+
+.banner img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+}
+
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    padding: 12px 24px;
+    background-color: rgba(0, 0, 0, 0.55);
+    margin: 0;
+    text-align: center;
+}
+
+/* Slideshow Section */
+.slide {
+    display: none;
+    position: relative;
+}
+
+.slide img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.caption {
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #ffffff;
+    padding: 8px 12px;
+    margin: 0;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Progress Bar Section */
+.progress-container {
+    background: #e0e0e0;
+    height: 24px;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.progress-bar {
+    background: #9966a3;
+    height: 100%;
+    width: 0%;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    line-height: 24px;
+    text-align: center;
+    transition: width 0.3s ease;
+}
+
+.status-message {
+    color: #d32f2f;
+    font-weight: bold;
+    min-height: 20px;
+}
+
+.button-group button {
+    padding: 8px 16px;
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+.button-group button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+/* FAQ Accordion Section */
+.collapsible {
+    background-color: #ecdbe8;
+    color: #682e70;
+    cursor: pointer;
+    padding: 12px;
+    width: 100%;
+    border: 1px solid #e4c7da;
+    text-align: left;
+    outline: none;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 6px;
+}
+
+.collapsible:hover {
+    background-color: #e0c2da;
+}
+
+.content {
+    display: none;
+    padding: 10px 14px;
+    background: #f1f1f1;
+    border: 1px solid #e0e0e0;
+    border-top: none;
+}
